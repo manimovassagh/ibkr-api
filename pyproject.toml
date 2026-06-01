@@ -1,0 +1,10 @@
+[project]
+name = "ibkr-api"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "ibapi>=9.81.1.post1",
+    "keyring>=25.7.0",
+    "pytest>=9.0.3",
+]
